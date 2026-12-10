@@ -1,12 +1,20 @@
-%% Initials
+%% constants
 
 f = 50; % output frequency
-w = 2 * pi * f; % output frequency
-v = 9; % output frequency
+vdc = 9; % output frequency
 
-cf = f * 1e3; % carrier frequency
+modulation_index = 0.9;
+frequency_ratio = 100;
+
+w = 2 * pi * f; % output frequency
+
+%% carrier
+
+cf = f * frequency_ratio; % carrier frequency
 ct = 1 / cf; % carrier period
-carrier_t = [0 ct / 4 ct / 2 3 * ct / 4 ct];
+carrier_v = vdc * modulation_index;
+carrier_t = [0 ct / 2 ct];
+carrier_a = [-carrier_v carrier_v -carrier_v];
 
 %% filter
 
