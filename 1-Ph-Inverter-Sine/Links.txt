@@ -1,0 +1,17 @@
+%% LC filter calculator
+
+https://www.omnicalculator.com/physics/lc-filter
+https://www.homemade-circuits.com/inverter-lc-filter-calculator/
+https://markimicrowave.com/technical-resources/tools/lc-filter-design-tool/
+
+%% Research papers
+
+% SPWM
+https://irphouse.com/ijeee/IJEEEv4n1__3.pdf
+https://www.researchgate.net/publication/332410226_Harmonic_Suppression_Strategy_in_Single-phase_SPWM_Based_on_Mixed_Integer_Nonlinear_Programming
+
+% Bipolar Unipolar
+https://www.ijirst.org/articles/IJIRSTV1I7111.pdf
+
+% Pulsed power
+https://ieeexplore.ieee.org/document/4326351
