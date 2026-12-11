@@ -2,9 +2,9 @@
 
 f = 50; % output frequency
 vdc = 325; % supply voltage
-p = 2500; % output power
+p = 250000; % output power
 modulation_index = 0.9;
-frequency_ratio = 8;
+frequency_ratio = 100;
 vrms = (vdc - 1.6) / sqrt(2); % output voltage
 
 i = p / vrms;
