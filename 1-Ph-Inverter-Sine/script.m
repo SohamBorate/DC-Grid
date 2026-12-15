@@ -31,6 +31,10 @@ filter_c = 1 / ((2 * pi * filter_f)^2 * filter_l);
 
 %% Error Controller
 
+pid_p = 0;
+pid_i = 0;
+pid_d = 0;
+
 G = tf(1, [filter_l*filter_c, filter_l/(vout^2/p), 1]);          % PWM gain is 1 because carrier_v = vdc
 C_pi = pidtune(G, 'PI', 2*pi*150); % crossover well below the 1 kHz LC resonance
 
