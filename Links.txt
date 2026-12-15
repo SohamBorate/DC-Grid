@@ -1,14 +1,24 @@
 %% LC filter calculator
-
 https://www.omnicalculator.com/physics/lc-filter
 https://www.homemade-circuits.com/inverter-lc-filter-calculator/
 https://markimicrowave.com/technical-resources/tools/lc-filter-design-tool/
 
 %% Research papers
 
-% SPWM
+% 1 Phase SPWM
 https://irphouse.com/ijeee/IJEEEv4n1__3.pdf
 https://www.researchgate.net/publication/332410226_Harmonic_Suppression_Strategy_in_Single-phase_SPWM_Based_on_Mixed_Integer_Nonlinear_Programming
+
+% 3 Phase SPWM
+https://www.ijareeie.com/upload/2017/may/72_14_Three.pdf
+https://ieeexplore.ieee.org/document/8376696
+
+% 1 Phase SPWM PID
+https://www.researchgate.net/publication/407074795_Simulation_Research_on_PID_Control_of_Single-Phase_Full-Bridge_Inverter_Based_on_MATLABSimulink
+https://pubs2.ascee.org/index.php/IJRCS/article/view/1876/pdf
+
+% LC Filter
+https://ieeexplore.ieee.org/document/9131263
 
 % Bipolar Unipolar
 https://www.ijirst.org/articles/IJIRSTV1I7111.pdf
