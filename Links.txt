@@ -5,6 +5,8 @@ https://markimicrowave.com/technical-resources/tools/lc-filter-design-tool/
 
 %% Research papers
 
+https://scispace.com/pdf/small-signal-modeling-and-controller-design-of-grid-x2p3elnvyz.pdf
+
 % 1 Phase SPWM
 https://irphouse.com/ijeee/IJEEEv4n1__3.pdf
 https://www.researchgate.net/publication/332410226_Harmonic_Suppression_Strategy_in_Single-phase_SPWM_Based_on_Mixed_Integer_Nonlinear_Programming
