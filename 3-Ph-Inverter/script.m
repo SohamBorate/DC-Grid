@@ -8,10 +8,11 @@ vout = 110; % RMS, phase to neutral
 frequency_ratio = 100;
 
 voutm = vout * sqrt(2);
+
 modulation_index = 2 * voutm / vdc;
 
 iout = p / (3 * vout);
-di = 1;
+di = 0.2 * iout * sqrt(2); % current ripple
 
 r_phase = 0;
 y_phase = -2 * pi / 3;
@@ -24,12 +25,12 @@ vref = voutm;
 cf = f * frequency_ratio; % carrier frequency
 ct = 1 / cf; % carrier period
 carrier_v = (vref) / modulation_index;
-carrier_t = [0 ct/4 ct/2 3*ct/4 ct];
-carrier_a = [0 carrier_v 0 -carrier_v 0];
+carrier_t = [0 ct/2 ct];
+carrier_a = [-carrier_v carrier_v -carrier_v];
 
 %% LC low pass filter
 
-filter_f = 1000;
+filter_f = 3 * f;
 
 filter_l = vdc / (2 * cf * di);
 
@@ -43,4 +44,4 @@ pid_d = 0; % 1
 
 %% Load
 
-load_r = 3 * vout ^ 2 / p;
+load_r = 3 * (vout ^ 2) / p;
