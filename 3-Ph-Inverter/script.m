@@ -4,13 +4,13 @@ f = 50; % output frequency
 w = 2 * pi * f;
 vdc = 400 - 1.6; % supply voltage
 p = 6.6e3; % output power
-vout = 240; % RMS
+vout = 110; % RMS, phase to neutral
 frequency_ratio = 100;
 
 voutm = vout * sqrt(2);
-modulation_index = voutm / vdc;
+modulation_index = 2 * voutm / vdc;
 
-iout = p / vout;
+iout = p / (3 * vout);
 di = 1;
 
 r_phase = 0;
@@ -29,7 +29,7 @@ carrier_a = [0 carrier_v 0 -carrier_v 0];
 
 %% LC low pass filter
 
-filter_f = 1e3;
+filter_f = 1000;
 
 filter_l = vdc / (2 * cf * di);
 
@@ -40,3 +40,7 @@ filter_c = 1 / ((2 * pi * filter_f)^2 * filter_l);
 pid_p = 0; % 10
 pid_i = 0; % 1
 pid_d = 0; % 1
+
+%% Load
+
+load_r = 3 * vout ^ 2 / p;
